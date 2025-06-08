@@ -1,0 +1,20 @@
+# Crud Creación de Base de Datos
+
+Creacion de Base de Datos Usuario, si no existe a continuación, 
+
+se selecciona sistema_usuario como DB por defecto
+
+**CREATE DATABASE IF NOT EXISTS** sistema_usuario;
+
+**USE** sistema_usuario;
+
+Creación de Tabla "Usuario"
+
+**CREATE TABLE IF NOT EXISTS** Usuario (
+
+	id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+	nombre VARCHAR(50),
+	email VARCHAR(50) UNIQUE,
+	contrasena VARCHAR(100), 
+	rol VARCHAR(20)
+);
